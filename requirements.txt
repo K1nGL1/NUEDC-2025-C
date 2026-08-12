@@ -1,0 +1,8 @@
+# Core dependencies
+numpy>=1.24
+opencv-python>=4.8
+PyQt5>=5.15
+ultralytics>=8.0
+
+# INA219 I2C driver used by ina219.py
+smbus
